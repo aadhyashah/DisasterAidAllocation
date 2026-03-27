@@ -1,3 +1,3 @@
 # DisasterAidAllocation
-DAD Final Project
+DAD Final Project /
 Makayla Shortino, Aadhya Shah
